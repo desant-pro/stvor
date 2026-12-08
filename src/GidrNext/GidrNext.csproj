@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Stvor</AssemblyName><RootNamespace>GidrNext</RootNamespace><Version>1.0.0</Version>
+    <Title>Створ</Title><AssemblyTitle>Створ</AssemblyTitle><Product>Створ</Product><Description>Створ — гидрологические расчёты и инженерная графика</Description>
+    <ApplicationIcon>Assets/stvor.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup><Resource Include="Assets/*.png"/><Resource Include="Assets/stvor.ico"/><Resource Include="Assets/Fonts/*.ttf"/></ItemGroup>
+  <ItemGroup><Content Include="Assets/Fonts/*-OFL.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/></ItemGroup>
+</Project>
